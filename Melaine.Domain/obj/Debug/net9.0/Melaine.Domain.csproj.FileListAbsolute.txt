@@ -1,0 +1,11 @@
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.AssemblyInfoInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.AssemblyInfo.cs
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.csproj.CoreCompileInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\bin\Debug\net9.0\Melaine.Domain.deps.json
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\bin\Debug\net9.0\Melaine.Domain.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\bin\Debug\net9.0\Melaine.Domain.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\refint\Melaine.Domain.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\Melaine.Domain.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Domain\obj\Debug\net9.0\ref\Melaine.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.csproj.AssemblyReference.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.AssemblyInfoInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.AssemblyInfo.cs
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.csproj.CoreCompileInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Infra.deps.json
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Infra.runtimeconfig.json
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Infra.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Infra.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Domain.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\bin\Debug\net9.0\Melaine.Domain.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine..59C10E00.Up2Date
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\refint\Melaine.Infra.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\Melaine.Infra.genruntimeconfig.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Infra\obj\Debug\net9.0\ref\Melaine.Infra.dll

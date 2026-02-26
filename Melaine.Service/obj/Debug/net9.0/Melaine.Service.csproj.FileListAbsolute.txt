@@ -1,0 +1,15 @@
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\bin\Debug\net9.0\Melaine.Service.deps.json
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\bin\Debug\net9.0\Melaine.Service.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\bin\Debug\net9.0\Melaine.Service.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\bin\Debug\net9.0\Melaine.Domain.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\bin\Debug\net9.0\Melaine.Domain.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.csproj.AssemblyReference.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.AssemblyInfoInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.AssemblyInfo.cs
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.csproj.CoreCompileInputs.cache
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine..76163367.Up2Date
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\refint\Melaine.Service.dll
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\Melaine.Service.pdb
+C:\Users\fabio\Desktop\Melaine\Melaine.Service\obj\Debug\net9.0\ref\Melaine.Service.dll
