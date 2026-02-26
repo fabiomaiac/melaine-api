@@ -8,10 +8,10 @@ Primeiro, restaure as dependências com o comando `dotnet restore`. Em seguida, 
 
 ## Swagger
 
-Com a aplicação em execução, verifique no terminal a URL exibida (ex: http://localhost:5000) e acesse /swagger.
+Com a aplicação em execução, verifique no terminal a URL exibida (ex: http://localhost:{porta}) e acesse /swagger.
 
 Exemplo:
-http://localhost:5000/swagger
+http://localhost:{porta}/swagger
 
 ## Exemplos de requests
 
