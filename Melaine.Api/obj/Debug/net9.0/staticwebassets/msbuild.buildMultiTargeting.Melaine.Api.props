@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Melaine.Api.props" />
-</Project>
